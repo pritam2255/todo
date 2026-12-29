@@ -1,0 +1,118 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    margin: 10px;
+    height: 120px;
+    width: 600px;
+    background-color: rgb(247, 251, 254);
+    border-radius: 8px;
+    padding: 10px 25px;
+
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    background-color: #ffff;
+    height: 50px;
+    justify-content: center;
+    margin: 15px;
+    padding: 0 8px;
+
+}
+
+.input-box input {
+    width: 500px;
+    border: none;
+    font-size: 25px;
+    outline: none;
+
+}
+
+.input-box-button {
+
+    border: none;
+    background-color: #ffff;
+    cursor: pointer;
+}
+
+
+img {
+    height: 45px;
+    width: 50px;
+}
+
+
+
+/* .output { */
+/* height: 50px; */
+/* width: 200px; */
+/* background-color: red; */
+/* } */
+
+.out {
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    background-color: rgb(215, 238, 230);
+    margin-bottom: 5px;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.title {
+    width: 80%;
+    overflow: scroll;
+    padding: 5px 10px;
+    font-size: 20px;
+    
+}
+
+/* .del { */
+/* width: 10%; */
+/*  */
+/* } */
+/*  */
+.no-scrollbar {
+    overflow: auto;
+    /* Or scroll */
+    scrollbar-width: none;
+    /* Firefox, modern Chrome/Edge, Safari 18.2+ */
+    -ms-overflow-style: none;
+    /* Legacy Edge & IE */
+}
+
+
+.del {
+    width: 45px;
+    height: 40px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.del img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
