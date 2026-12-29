@@ -37,7 +37,7 @@ function add() {
     const inputVal = input.value.trim()
     if (check(todo, inputVal)) {
         todo.push(inputVal)
-        console.log(todo)
+        console.log("todo", todo)
         display()
     }
     input.value = ''
